@@ -1,0 +1,23 @@
+# Node / backend
+server/node_modules/
+server/dist/
+server/data/
+server/*.db
+server/*.db-wal
+server/*.db-shm
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/.kotlin/
+android/local.properties
+android/keystore.properties
+*.jks
+*.keystore
+
+# IDE e sistema
+.idea/
+.vscode/
+.DS_Store
+*.log
